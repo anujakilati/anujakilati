@@ -4,13 +4,15 @@
 
 🔗 Here is my LinkedIn: www.linkedin.com/in/ananya-jakilati
 
-⚡ Fun fact: Skilled in Python, C, C++, Java, Machine Learning, Swift, Autodesk Inventor
+⚡ Fun fact: Skilled in Python, C, C++, Java, React, PostgreSQL, Machine Learning, Swift, Autodesk Inventor
 
 📫 Contact: anu.jakilati@gmail.com
 
 🎬 Here are some projects!
 
       📗 Google ML: https://github.com/anujakilati/QueryPopularityRanking-System
+
+      📘 Atlas (Video Monitoring System): https://github.com/anujakilati/atlas-works.git
 
       📙 Break Through Tech AI, ML Foundations Course Labs: https://github.com/anujakilati/BreakThroughTechAI
 
