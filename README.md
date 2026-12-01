@@ -13,8 +13,11 @@
       📗 Google ML: https://github.com/anujakilati/QueryPopularityRanking-System
 
       📘 Atlas (Video Monitoring System): https://github.com/anujakilati/atlas-works.git
+            Video: https://devpost.com/software/atlas-ahvp9x
 
-      📙 Break Through Tech AI, ML Foundations Course Labs: https://github.com/anujakilati/BreakThroughTechAI
+      📙 BrowseIQ
+            Video: https://devpost.com/software/browseiq?ref_content=my-projects-tab&ref_feature=my_projects
 
-      📕 Kaggle Collagen Competition: https://github.com/anujakilati/Kaggle-Collagen
+      📕 Break Through Tech AI, ML Foundations Course Labs: https://github.com/anujakilati/BreakThroughTechAI
 
+      📗 Kaggle Collagen Competition: https://github.com/anujakilati/Kaggle-Collagen
